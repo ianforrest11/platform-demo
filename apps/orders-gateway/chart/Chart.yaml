@@ -5,6 +5,6 @@ type: application
 # Chart version. The image is chosen per environment (apps/orders-gateway/cd/<env>.yaml).
 version: 0.1.0
 appVersion: "main"
-home: https://github.com/iantest11111989/platform-demo
+home: https://github.com/ianforrest11/platform-demo
 sources:
-  - https://github.com/iantest11111989/platform-demo/tree/main/app
+  - https://github.com/ianforrest11/platform-demo/tree/main/app

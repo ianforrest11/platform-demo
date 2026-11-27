@@ -1,7 +1,7 @@
 # Host-side helpers for ./platform and ./pipeline (POSIX sh, sourced). The
 # caller sets REPO_ROOT and cds there.
 # shellcheck shell=sh
-TOOLBOX_REPO=ghcr.io/iantest11111989/orders-gateway-platform-toolbox
+TOOLBOX_REPO=ghcr.io/ianforrest11/orders-gateway-platform-toolbox
 
 die() { printf 'error: %s\n' "$*" >&2; exit 1; }
 

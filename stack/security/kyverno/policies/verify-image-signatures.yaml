@@ -7,7 +7,7 @@ metadata:
   annotations:
     policies.kyverno.io/title: Verify app image signatures
     policies.kyverno.io/description: >-
-      ghcr.io/iantest11111989/orders-gateway images must be signed by the
+      ghcr.io/ianforrest11/orders-gateway images must be signed by the
       app workflow on main (keyless cosign, GitHub OIDC).
 spec:
   validationActions: [Deny]
@@ -26,7 +26,7 @@ spec:
         operations: [CREATE, UPDATE]
         resources: [pods]
   matchImageReferences:
-    - glob: ghcr.io/iantest11111989/orders-gateway*
+    - glob: ghcr.io/ianforrest11/orders-gateway*
   validationConfigurations:
     # The environments already deploy by digest.
     mutateDigest: false
@@ -37,7 +37,9 @@ spec:
       cosign:
         keyless:
           # The GHCR images were signed by the former cd-app.yml / app.yml on
-          # main; local ./pipeline images (localhost/) aren't matched.
+          # main; local ./pipeline images (localhost/) aren't matched. The repo
+          # moved from iantest11111989 to ianforrest11 and the images were
+          # copied with their signatures, so the signer is still the old repo.
           identities:
             - issuer: https://token.actions.githubusercontent.com
               subjectRegExp: ^https://github\.com/iantest11111989/orders-gateway-platform/\.github/workflows/(cd-app|app)\.yml@refs/heads/main$

@@ -9,4 +9,4 @@ metadata:
 spec:
   containers:
     - name: app
-      image: ghcr.io/iantest11111989/orders-gateway:v1
+      image: ghcr.io/ianforrest11/orders-gateway:v1

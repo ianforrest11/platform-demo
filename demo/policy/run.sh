@@ -11,8 +11,8 @@ source "$(dirname "$0")/../lib.sh"
 
 # Built before image signing; staging and prod ran it until
 # 2026-11-25. Still in GHCR, never signed.
-UNSIGNED_IMAGE=ghcr.io/iantest11111989/orders-gateway@sha256:09c2177caeb2c7b701c1f091fd65600065c836d4b25b930bff82cb6ec62b3476
-SIGNED_IMAGE=ghcr.io/iantest11111989/orders-gateway:v1
+UNSIGNED_IMAGE=ghcr.io/ianforrest11/orders-gateway@sha256:09c2177caeb2c7b701c1f091fd65600065c836d4b25b930bff82cb6ec62b3476
+SIGNED_IMAGE=ghcr.io/ianforrest11/orders-gateway:v1
 
 # A pod that meets Pod Security "restricted" (which the app namespaces enforce, and
 # which the API server checks before Kyverno), so the image is the only

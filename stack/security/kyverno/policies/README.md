@@ -8,7 +8,7 @@ Most policies are in Audit: they report problems but don't block. Two are in Enf
 | --- | --- | --- |
 | `disallow-latest-tag` | Enforce in `dev`, `staging`, `prod`, `demo` | Every image has a tag or digest, and never `:latest` |
 | `disallow-latest-tag-platform` | Audit | The same check everywhere else |
-| `verify-image-signatures` | Enforce, `ghcr.io/iantest11111989/orders-gateway*` images only | The image has a keyless cosign signature from this repo's app workflow on `main` |
+| `verify-image-signatures` | Enforce, `ghcr.io/ianforrest11/orders-gateway*` images only | The image has a keyless cosign signature from this repo's app workflow on `main` |
 | `restrict-image-registries` | Audit | Images come from an approved registry, including the in-cluster one at `localhost:30500` |
 | `require-resources` | Audit | Every container has CPU and memory requests and a memory limit |
 | `require-probes` | Audit | Long-running workloads have liveness and readiness probes |

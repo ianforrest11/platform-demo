@@ -9,7 +9,7 @@ spec:
   securityContext: {runAsNonRoot: true}
   containers:
     - name: app
-      image: ghcr.io/iantest11111989/orders-gateway:v1@sha256:0000000000000000000000000000000000000000000000000000000000000000
+      image: ghcr.io/ianforrest11/orders-gateway:v1@sha256:0000000000000000000000000000000000000000000000000000000000000000
       resources:
         requests: {cpu: 10m, memory: 16Mi}
         limits: {memory: 32Mi}
@@ -28,7 +28,7 @@ spec:
   securityContext: {runAsNonRoot: true}
   containers:
     - name: app
-      image: ghcr.io/iantest11111989/orders-gateway:latest
+      image: ghcr.io/ianforrest11/orders-gateway:latest
       resources: {requests: {cpu: 10m, memory: 16Mi}, limits: {memory: 32Mi}}
       securityContext: {readOnlyRootFilesystem: true, allowPrivilegeEscalation: false, capabilities: {drop: [ALL]}}
 ---
@@ -42,7 +42,7 @@ spec:
   securityContext: {runAsNonRoot: true}
   containers:
     - name: app
-      image: ghcr.io/iantest11111989/orders-gateway
+      image: ghcr.io/ianforrest11/orders-gateway
       resources: {requests: {cpu: 10m, memory: 16Mi}, limits: {memory: 32Mi}}
       securityContext: {readOnlyRootFilesystem: true, allowPrivilegeEscalation: false, capabilities: {drop: [ALL]}}
 ---
@@ -99,7 +99,7 @@ spec:
   securityContext: {runAsNonRoot: true}
   containers:
     - name: app
-      image: ghcr.io/iantest11111989/orders-gateway:v1
+      image: ghcr.io/ianforrest11/orders-gateway:v1
       resources: {requests: {cpu: 10m, memory: 16Mi}}
       securityContext: {readOnlyRootFilesystem: true, allowPrivilegeEscalation: false, capabilities: {drop: [ALL]}}
 ---
@@ -112,7 +112,7 @@ metadata:
 spec:
   containers:
     - name: app
-      image: ghcr.io/iantest11111989/orders-gateway:v1
+      image: ghcr.io/ianforrest11/orders-gateway:v1
       resources: {requests: {cpu: 10m, memory: 16Mi}, limits: {memory: 32Mi}}
       securityContext: {readOnlyRootFilesystem: true, allowPrivilegeEscalation: false, capabilities: {drop: [ALL]}}
 ---
@@ -126,7 +126,7 @@ spec:
   securityContext: {runAsNonRoot: true}
   containers:
     - name: app
-      image: ghcr.io/iantest11111989/orders-gateway:v1
+      image: ghcr.io/ianforrest11/orders-gateway:v1
       resources: {requests: {cpu: 10m, memory: 16Mi}, limits: {memory: 32Mi}}
       securityContext: {allowPrivilegeEscalation: false, capabilities: {drop: [ALL]}}
 ---
@@ -139,7 +139,7 @@ spec:
   securityContext: {runAsNonRoot: true}
   containers:
     - name: app
-      image: ghcr.io/iantest11111989/orders-gateway:v1
+      image: ghcr.io/ianforrest11/orders-gateway:v1
       resources: {requests: {cpu: 10m, memory: 16Mi}, limits: {memory: 32Mi}}
       securityContext: {readOnlyRootFilesystem: true, allowPrivilegeEscalation: false, capabilities: {drop: [ALL]}}
 ---
@@ -169,7 +169,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: ghcr.io/iantest11111989/orders-gateway:v1
+          image: ghcr.io/ianforrest11/orders-gateway:v1
           livenessProbe: {httpGet: {path: /healthz, port: 8080}}
           readinessProbe: {httpGet: {path: /readyz, port: 8080}}
 ---
@@ -185,7 +185,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: ghcr.io/iantest11111989/orders-gateway:v1
+          image: ghcr.io/ianforrest11/orders-gateway:v1
           readinessProbe: {httpGet: {path: /readyz, port: 8080}}
 ---
 # :latest outside the app namespaces: only the platform (Audit) policy reports it.

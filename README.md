@@ -20,7 +20,7 @@ The platform uses 6 CPU and 12 GB. On a Mac, keep the checkout under your home f
 ## Start it
 
 ```sh
-git clone https://github.com/iantest11111989/platform-demo.git
+git clone https://github.com/ianforrest11/platform-demo.git
 cd platform-demo
 docker compose up -d --wait
 curl localhost:8080/version

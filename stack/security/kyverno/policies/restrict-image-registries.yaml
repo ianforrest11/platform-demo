@@ -8,7 +8,7 @@ metadata:
   annotations:
     policies.kyverno.io/title: Restrict image registries
     policies.kyverno.io/description: >-
-      Images must be fully qualified and come from ghcr.io/iantest11111989,
+      Images must be fully qualified and come from ghcr.io/ianforrest11,
       quay.io, registry.k8s.io, docker.io, ecr-public.aws.com or
       reg.kyverno.io, or the in-stack registry localhost:30500. A bare name like "alpine:3" fails: write
       docker.io/library/alpine:3 so the registry is explicit.
@@ -33,7 +33,7 @@ spec:
         + (has(object.spec.ephemeralContainers) ? object.spec.ephemeralContainers.map(c, c.image) : [])
     - name: allowed
       expression: >-
-        ['ghcr.io/iantest11111989/', 'quay.io/', 'registry.k8s.io/', 'docker.io/',
+        ['ghcr.io/ianforrest11/', 'quay.io/', 'registry.k8s.io/', 'docker.io/',
          'ecr-public.aws.com/', 'reg.kyverno.io/', 'localhost:30500/']
   validations:
     - expression: >-

@@ -24,7 +24,7 @@ spec:
             description: >-
               The live state of {{ $labels.name }} differs from Git and Argo CD hasn't
               been able to sync it. Changes merged for it aren't reaching the cluster.
-            runbook_url: https://github.com/iantest11111989/platform-demo/blob/main/stack/observability/runbooks/ArgoCDAppOutOfSync.md
+            runbook_url: https://github.com/ianforrest11/platform-demo/blob/main/stack/observability/runbooks/ArgoCDAppOutOfSync.md
 
         # A promotion pushed but never synced: a reminder, not an outage.
         - alert: ArgoCDManualSyncPending
@@ -38,7 +38,7 @@ spec:
               Git has a change for {{ $labels.name }} that nobody has synced, so it still runs
               what it ran before. Sync it (the Argo CD UI, or ./pipeline cd --sync), or
               revert the change in Git.
-            runbook_url: https://github.com/iantest11111989/platform-demo/blob/main/stack/observability/runbooks/ArgoCDManualSyncPending.md
+            runbook_url: https://github.com/ianforrest11/platform-demo/blob/main/stack/observability/runbooks/ArgoCDManualSyncPending.md
 
         # Missing: a resource Git expects doesn't exist.
         - alert: ArgoCDAppUnhealthy
@@ -50,7 +50,7 @@ spec:
             summary: "Argo CD application {{ $labels.name }} is {{ $labels.health_status }}"
             description: >-
               {{ $labels.name }} has been {{ $labels.health_status }} for 10 minutes.
-            runbook_url: https://github.com/iantest11111989/platform-demo/blob/main/stack/observability/runbooks/ArgoCDAppUnhealthy.md
+            runbook_url: https://github.com/ianforrest11/platform-demo/blob/main/stack/observability/runbooks/ArgoCDAppUnhealthy.md
 
         # Each kind node's root cgroup is the whole node container, so this sum
         # matches `./platform budget`. At 90% nodes near their 4 GiB cap and OOM.
@@ -63,4 +63,4 @@ spec:
             summary: "The stack uses {{ $value | humanizePercentage }} of its 12 GiB memory budget"
             description: >-
               Memory across the kind nodes has been above 90% of the budget for 10 minutes.
-            runbook_url: https://github.com/iantest11111989/platform-demo/blob/main/stack/observability/runbooks/StackNearMemoryBudget.md
+            runbook_url: https://github.com/ianforrest11/platform-demo/blob/main/stack/observability/runbooks/StackNearMemoryBudget.md

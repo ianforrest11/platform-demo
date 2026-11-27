@@ -4,7 +4,7 @@
 env: dev
 
 image:
-  repository: ghcr.io/iantest11111989/orders-gateway
+  repository: ghcr.io/ianforrest11/orders-gateway
   # Required. Promotion changes only this line.
   tag: ""
   # Optional. When set the pod runs repository@digest, so a re-pushed tag
